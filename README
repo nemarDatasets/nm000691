@@ -1,4 +1,4 @@
-# The 21st Century Prototyping Affordance study (fNIRS)
+# DLPFC fNIRS while evaluating physical, virtual and mixed-reality prototypes (Dybvik et al. 2025)
 
 Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
@@ -56,9 +56,10 @@ The 'right' arrow button is currently used to skip routines in this
 - event durations (10 s for every marker) are the values stored by the NIRx SNIRF export; the meaning of trigger codes 1-3 is not documented in the release.
 - one run lasts about twice the median (1474 s) and carries 10 instead of 8 markers; its participant code has two PsychoPy logs in the release, which suggests a restarted session within one recording.
 
-## Source data, code and quality checks (version 1.0.1)
+## Source data, code and quality checks (version 1.0.2)
 
 - sourcedata/osf_xh9yw/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 2 outlier recordings.
 - sourcedata/paper/10.1038_s41598-025-23557-z.pdf: open-access PDF of the paper (CC-BY).

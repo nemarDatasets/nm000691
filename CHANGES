@@ -1,3 +1,8 @@
+1.0.2
+  - sourcedata/osf_xh9yw/ unchanged (101 files).
+  - code/, code/qc/ refreshed; code/processing/ (config.py + fnirs_pipeline.py, one-command fNIRS processing) added or refreshed.
+  - Name changed to "DLPFC fNIRS while evaluating physical, virtual and mixed-reality prototypes (Dybvik et al. 2025)" (was "The 21st Century Prototyping Affordance study (fNIRS)").
+
 1.0.1
   - sourcedata/ added: the original release files exactly as downloaded (101 files, 1,682,473,766 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
   - code/ added: converter snapshot f39c2bb7ec, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
