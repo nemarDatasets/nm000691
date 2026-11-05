@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "DLPFC fNIRS while evaluating physical, virtual and mixed-reality prototypes (Dybvik et al. 2025)",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 88 participants who evaluated physical, virtual and mixed-reality prototypes while dorsolateral prefrontal cortex (DLPFC) activity was measured. The data were acquired with a continuous-wave NIRx system at 760 and 850 nm and are provided in BIDS-NIRS (SNIRF) format with event markers for a prototype evaluation task. The dataset supports study of how prototype fidelity and medium affect prefrontal brain activity in design evaluation.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx device at wavelengths of 760 and 850 nm during a prototype evaluation task. Each participant completed one recording with event markers (706 events across runs). Raw CW intensity was converted to SNIRF without filtering or resampling.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Dybvik, Henrikke": {
       "orcid": "0000-0003-1076-9684"
@@ -9,6 +14,31 @@
       "orcid": "0000-0003-2692-110X"
     }
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "dorsolateral prefrontal cortex"
+    },
+    {
+      "term": "prototyping"
+    },
+    {
+      "term": "virtual reality"
+    },
+    {
+      "term": "mixed reality"
+    },
+    {
+      "term": "design evaluation"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.17605/osf.io/xh9yw",
@@ -31,43 +61,31 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "The 21st Century Prototyping Affordance study (fNIRS)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
-    "438 MB (89 files)"
+    "2.00 GB (191 files)"
   ],
   "formats": [
+    ".bin",
+    ".csv",
+    ".glb",
+    ".gltf",
+    ".jpeg",
     ".json",
+    ".md",
+    ".pdf",
+    ".png",
+    ".psyexp",
+    ".py",
+    ".sh",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".txt",
+    ".zip"
   ],
-  "description": "This dataset contains fNIRS recordings from 88 participants who evaluated physical, virtual, and mixed reality prototypes in the 21st Century Prototyping Affordance study. Data were acquired with a NIRx system at 760 and 850 nm and converted to BIDS-NIRS (SNIRF). The recordings support research on prefrontal brain activity, including the DLPFC, during prototype evaluation in design.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx device at two wavelengths (760 and 850 nm) during a prototype evaluation task. Participants evaluated prototypes in physical, virtual and mixed reality conditions, with 706 event markers across runs. Raw SNIRF files were converted to BIDS-NIRS without filtering or resampling.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "prototyping"
-    },
-    {
-      "term": "mixed reality"
-    },
-    {
-      "term": "virtual reality"
-    },
-    {
-      "term": "dorsolateral prefrontal cortex"
-    },
-    {
-      "term": "design evaluation"
-    }
-  ],
-  "source_hash": "4ae00fe719d1d225caa33e864d7fa399037e8ae812633fb46579efc39450b34c"
+  "source_hash": "420bcc366b098c2bf7246e7590801e42628ddf5d17f20f2fcbba860a439aeeb3"
 }
