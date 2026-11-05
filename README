@@ -1,0 +1,58 @@
+# The 21st Century Prototyping Affordance study (fNIRS)
+
+Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+
+## Original description (repository metadata, shortened)
+
+The 'right' arrow button is currently used to skip routines in this
+
+## Source
+
+- Repository: osf (osf:xh9yw)
+- Dataset DOI: https://doi.org/10.17605/osf.io/xh9yw
+- URL: https://osf.io/xh9yw
+- Creators (repository metadata): Dybvik, Henrikke; Snider, Chris
+- Publication year: 2024
+- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
+- Associated paper: doi:10.1038/s41598-025-23557-z (Users evaluating physical, virtual, and mixed reality prototypes exhibit differential DLPFC brain activity) [paper link (confirmed, reverse)]
+
+## Contents of this copy
+
+- Recordings converted: 88 of 88 selected (snirf files in the release); subjects: 88; total duration: 18.788 h.
+- fNIRS recording files found by the census, by format: {'snirf': 88, 'nirs': 88, 'nirx': 88}. Only the snirf files were converted.
+- Other files in the release, not converted (file type: count, from the census inventory): {'csv': 89, 'nirs': 88, 'wl1': 88, 'wl2': 88, 'roh': 88, 'acc': 88, 'hdr': 88, 'tri': 88, 'mat': 88, 'png': 4, 'psyexp': 1, 'glb': 1, 'bin': 1, 'gltf': 1, 'jpeg': 1}. They stay available from the source repository.
+- PsychoPy survey logs (data/psychopy_data, keyed by the source participant codes, which this copy replaces by p### labels), the PsychoPy experiment and the 3-D drill model remain available from the source repository.
+- Tasks (BIDS task labels): prototypeevaluation.
+- Device (census): NIRx.
+- Wavelengths (census, nm): 760; 850.
+- Signal type (census): raw CW intensity (Homer .nirs d); raw CW intensity (NIRx .wl1/.wl2); raw CW intensity (SNIRF dataType 1).
+- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 4576}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
+
+## Participants
+
+- participants.tsv lists the 88 converted subjects. The release has no per-subject demographic table, so only participant_id is given.
+- Paper text on participants (scope as stated in the paper, which may cover a subgroup or a larger sample than this release): "Participants were screened prior to participation, and only participated if they fit the following inclusion criteria: Participant sample: Based on the conventi"
+
+## Conversion
+
+- SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 (or set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
+- 88 of 88 converted files open with mne.io.read_raw_snirf (MNE-Python).
+- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+
+## Optode positions
+
+- Positions stored in the source files were kept as they are (dimensions seen: [3]). The coordinate frame is not stated in the files, so coordsystem.json says Other.
+- Census position class: (a) MNI / template 3D.
+
+## Events
+
+- 706 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
+- Condition labels found by the census: 1; 2; 3.
+
+## Known gaps
+
+- event durations (10 s for every marker) are the values stored by the NIRx SNIRF export; the meaning of trigger codes 1-3 is not documented in the release.
+- one run lasts about twice the median (1474 s) and carries 10 instead of 8 markers; its participant code has two PsychoPy logs in the release, which suggests a restarted session within one recording.
+

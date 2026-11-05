@@ -1,0 +1,10 @@
+{
+  "TaskName": "prototypeevaluation",
+  "SamplingFrequency": 10.1725,
+  "NIRSChannelCount": 52,
+  "NIRSSourceOptodeCount": 8,
+  "NIRSDetectorOptodeCount": 14,
+  "RecordingDuration": 749.076,
+  "RecordingType": "continuous",
+  "Manufacturer": "NIRx Medizintechnik GmbH"
+}
