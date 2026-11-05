@@ -1,0 +1,73 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Dybvik, Henrikke": {
+      "orcid": "0000-0003-1076-9684"
+    },
+    "Snider, Chris": {
+      "orcid": "0000-0003-2692-110X"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17605/osf.io/xh9yw",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41598-025-23557-z",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000691",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000691",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "The 21st Century Prototyping Affordance study (fNIRS)",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "438 MB (89 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "This dataset contains fNIRS recordings from 88 participants who evaluated physical, virtual, and mixed reality prototypes in the 21st Century Prototyping Affordance study. Data were acquired with a NIRx system at 760 and 850 nm and converted to BIDS-NIRS (SNIRF). The recordings support research on prefrontal brain activity, including the DLPFC, during prototype evaluation in design.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx device at two wavelengths (760 and 850 nm) during a prototype evaluation task. Participants evaluated prototypes in physical, virtual and mixed reality conditions, with 706 event markers across runs. Raw SNIRF files were converted to BIDS-NIRS without filtering or resampling.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "prototyping"
+    },
+    {
+      "term": "mixed reality"
+    },
+    {
+      "term": "virtual reality"
+    },
+    {
+      "term": "dorsolateral prefrontal cortex"
+    },
+    {
+      "term": "design evaluation"
+    }
+  ],
+  "source_hash": "4ae00fe719d1d225caa33e864d7fa399037e8ae812633fb46579efc39450b34c"
+}
