@@ -1,0 +1,76 @@
+{
+ "id": "osf_xh9yw",
+ "qc_version": "qc-1",
+ "n_recordings": 88,
+ "n_read": 88,
+ "channels_per_recording": {
+  "52": 88
+ },
+ "n_subjects": 88,
+ "recordings_per_subject": {
+  "1": 88
+ },
+ "channels_per_subject_max": {
+  "52": 88
+ },
+ "sources_used": {
+  "8": 88
+ },
+ "detectors_used": {
+  "14": 88
+ },
+ "sd_pairs": {
+  "26": 88
+ },
+ "wavelengths": {
+  "760,850": 88
+ },
+ "channel_types_total": {
+  "raw": 4576
+ },
+ "channel_type_sets": {
+  "raw:52": 88
+ },
+ "short_pairs": {
+  "8": 88
+ },
+ "short_how": {
+  "3D distance < 15 mm": 88
+ },
+ "layout_signatures": 1,
+ "layout_main_share": 1.0,
+ "outlier_recordings": [
+  {
+   "file": "sub-p042/nirs/sub-p042_task-prototypeevaluation_nirs.snirf",
+   "subject": "p042",
+   "why": [
+    "signal SD outlier (z=-3.99)"
+   ]
+  },
+  {
+   "file": "sub-p068/nirs/sub-p068_task-prototypeevaluation_nirs.snirf",
+   "subject": "p068",
+   "why": [
+    "signal SD outlier (z=-4.86)"
+   ]
+  }
+ ],
+ "n_outlier_recordings": 2,
+ "outlier_subjects": [],
+ "channel_stats_overall": {
+  "n_channels_total": 4576,
+  "pct_channels_flat_gt50": 0.0,
+  "pct_channels_nan_gt50": 0.0,
+  "pct_channels_saturated_gt5": 0.0,
+  "sci_median_of_recordings": 0.976039,
+  "cardiac_frac_median_of_recordings": 0.113712,
+  "note": "cardiac_frac = Welch power 0.8-1.8 Hz / power 0.01-min(fs/2,5) Hz per channel (None when fs <= 3.6 Hz); SCI = correlation of the two wavelengths band-passed 0.7-1.5 Hz per source-detector pair (raw/OD only)."
+ },
+ "layout_flags": [],
+ "layout_verdict": "CONSISTENT",
+ "plots": [
+  "channels_distribution.png",
+  "channels_quality.png",
+  "channels_sd_heatmap.png"
+ ]
+}

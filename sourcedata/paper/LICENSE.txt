@@ -1,0 +1,9 @@
+Paper: Users evaluating physical, virtual, and mixed reality prototypes exhibit differential DLPFC brain activity
+DOI: https://doi.org/10.1038/s41598-025-23557-z
+Journal / year: Scientific Reports 2025
+File: 10.1038_s41598-025-23557-z.pdf (sha256 dc013b7e49fed1ef0080cf63b5214369ab7356f99262208a66883d76c1ed54c6, 3093037 bytes)
+Downloaded from: https://www.nature.com/articles/s41598-025-23557-z.pdf (final URL https://www.nature.com/articles/s41598-025-23557-z.pdf?error=cookies_not_supported&code=9aa7b4a7-c20d-41b8-aaad-7a8d1cf11fde)
+Version: publishedVersion
+Licence: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.
+Source of the licence statement: OpenAlex work https://openalex.org/W4416203242 location https://doi.org/10.1038/s41598-025-23557-z field "license" = 'cc-by'; retrieved 2026-11-05T11:13:59Z.
+The PDF is included unchanged. Please cite the paper; the licence terms above apply to this file.

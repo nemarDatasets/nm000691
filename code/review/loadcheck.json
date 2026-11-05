@@ -1,0 +1,2220 @@
+{
+ "id": "osf_xh9yw",
+ "n_files": 88,
+ "checked": 88,
+ "files": [
+  {
+   "file": "sub-p001/nirs/sub-p001_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666668,
+   "n_times": 6432,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.01657609
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p002/nirs/sub-p002_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666668,
+   "n_times": 7620,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.11995734499999999
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p003/nirs/sub-p003_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666668,
+   "n_times": 8504,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.138957505
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p004/nirs/sub-p004_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.17252604166667,
+   "n_times": 6998,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.058515250000000005
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p005/nirs/sub-p005_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666668,
+   "n_times": 5475,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.18970269
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p006/nirs/sub-p006_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.17252604166667,
+   "n_times": 7061,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.08108285
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p007/nirs/sub-p007_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666666,
+   "n_times": 5419,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.01947931
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p008/nirs/sub-p008_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666666,
+   "n_times": 5928,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.17348922500000002
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p009/nirs/sub-p009_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.17252604166667,
+   "n_times": 6082,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.18212775
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p010/nirs/sub-p010_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666666,
+   "n_times": 8398,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.02503559
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p011/nirs/sub-p011_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666668,
+   "n_times": 5136,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.178299745
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p012/nirs/sub-p012_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666668,
+   "n_times": 8019,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.111578705
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p013/nirs/sub-p013_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666668,
+   "n_times": 7716,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.12320057000000001
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p014/nirs/sub-p014_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666666,
+   "n_times": 9382,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.12079682500000001
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p015/nirs/sub-p015_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666668,
+   "n_times": 5502,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0358366
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p016/nirs/sub-p016_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666666,
+   "n_times": 8509,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.28968452
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p017/nirs/sub-p017_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666668,
+   "n_times": 6732,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.17281687
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p018/nirs/sub-p018_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666668,
+   "n_times": 7605,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.18421751
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p019/nirs/sub-p019_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666668,
+   "n_times": 9198,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.043189525
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p020/nirs/sub-p020_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666666,
+   "n_times": 7744,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.20588446
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p021/nirs/sub-p021_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666668,
+   "n_times": 6543,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.27747777500000004
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p022/nirs/sub-p022_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.17252604166667,
+   "n_times": 8513,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.10030862499999998
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p023/nirs/sub-p023_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666666,
+   "n_times": 8092,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.12502564
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p024/nirs/sub-p024_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666668,
+   "n_times": 8674,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.06800397999999999
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p025/nirs/sub-p025_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666666,
+   "n_times": 14995,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.042273845
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p026/nirs/sub-p026_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666666,
+   "n_times": 9508,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.02940221
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p027/nirs/sub-p027_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666666,
+   "n_times": 6697,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.034938475
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p028/nirs/sub-p028_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666668,
+   "n_times": 7868,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.17397902999999998
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p029/nirs/sub-p029_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666666,
+   "n_times": 8053,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.208756275
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p030/nirs/sub-p030_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666666,
+   "n_times": 8830,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.18548525500000002
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p031/nirs/sub-p031_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666666,
+   "n_times": 7549,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.203368235
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p032/nirs/sub-p032_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.17252604166667,
+   "n_times": 6556,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.06616973000000001
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p033/nirs/sub-p033_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666668,
+   "n_times": 10397,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.03360122
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p034/nirs/sub-p034_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666666,
+   "n_times": 9521,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.306598225
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p035/nirs/sub-p035_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666666,
+   "n_times": 5314,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.06251146499999999
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p036/nirs/sub-p036_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666668,
+   "n_times": 6734,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.22446349999999998
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p037/nirs/sub-p037_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666666,
+   "n_times": 7003,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.26418125
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p038/nirs/sub-p038_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666666,
+   "n_times": 5079,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.15159376
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p039/nirs/sub-p039_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666668,
+   "n_times": 5840,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.127260195
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p040/nirs/sub-p040_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666668,
+   "n_times": 7146,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.018982205000000002
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p041/nirs/sub-p041_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666668,
+   "n_times": 7202,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.23675775500000001
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p042/nirs/sub-p042_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666666,
+   "n_times": 7653,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.01414048
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p043/nirs/sub-p043_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666668,
+   "n_times": 8667,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.111407235
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p044/nirs/sub-p044_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666666,
+   "n_times": 6201,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.03818037
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p045/nirs/sub-p045_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666668,
+   "n_times": 6771,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.14813049
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p046/nirs/sub-p046_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666668,
+   "n_times": 10467,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.052495135
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p047/nirs/sub-p047_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666668,
+   "n_times": 11573,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.122747965
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p048/nirs/sub-p048_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666668,
+   "n_times": 7068,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.13461520500000002
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p049/nirs/sub-p049_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666668,
+   "n_times": 7035,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.16036137500000003
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p050/nirs/sub-p050_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666666,
+   "n_times": 6961,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.12696481999999998
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p051/nirs/sub-p051_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666664,
+   "n_times": 7413,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.16841788
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p052/nirs/sub-p052_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.17252604166667,
+   "n_times": 6944,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.088142235
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p053/nirs/sub-p053_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666666,
+   "n_times": 9293,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.054035454999999996
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p054/nirs/sub-p054_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.17252604166667,
+   "n_times": 5947,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.065904895
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p055/nirs/sub-p055_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666668,
+   "n_times": 7072,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.07305289000000001
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p056/nirs/sub-p056_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666668,
+   "n_times": 10260,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.040255915
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p057/nirs/sub-p057_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666668,
+   "n_times": 7960,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.040234125
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p058/nirs/sub-p058_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666666,
+   "n_times": 7990,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0910364
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p059/nirs/sub-p059_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.17252604166667,
+   "n_times": 6773,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.18031909000000002
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p060/nirs/sub-p060_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666666,
+   "n_times": 4684,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.047355789999999995
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p061/nirs/sub-p061_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666668,
+   "n_times": 7979,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.289683175
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p062/nirs/sub-p062_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666666,
+   "n_times": 7405,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.06622154
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p063/nirs/sub-p063_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666666,
+   "n_times": 14770,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.24107219000000002
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p064/nirs/sub-p064_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666666,
+   "n_times": 6844,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.049208025
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p065/nirs/sub-p065_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666668,
+   "n_times": 7796,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.09039000000000001
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p066/nirs/sub-p066_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666666,
+   "n_times": 7735,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.035450655
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p067/nirs/sub-p067_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666666,
+   "n_times": 5269,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.079356015
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p068/nirs/sub-p068_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.17252604166667,
+   "n_times": 8039,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.007339775
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p069/nirs/sub-p069_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.17252604166667,
+   "n_times": 6715,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.18120331
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p070/nirs/sub-p070_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666666,
+   "n_times": 8948,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.106596205
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p071/nirs/sub-p071_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666666,
+   "n_times": 9277,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.177492025
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p072/nirs/sub-p072_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.17252604166667,
+   "n_times": 13095,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.11277970500000001
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p073/nirs/sub-p073_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666668,
+   "n_times": 10394,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.05215624
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p074/nirs/sub-p074_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666668,
+   "n_times": 8152,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.109899215
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p075/nirs/sub-p075_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666668,
+   "n_times": 6278,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.03468254
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p076/nirs/sub-p076_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666668,
+   "n_times": 6687,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.06717851
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p077/nirs/sub-p077_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666668,
+   "n_times": 7395,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.11596124499999999
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p078/nirs/sub-p078_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666666,
+   "n_times": 5980,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.195316
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p079/nirs/sub-p079_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666668,
+   "n_times": 8679,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.059649284999999996
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p080/nirs/sub-p080_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666668,
+   "n_times": 12152,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.039502635
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p081/nirs/sub-p081_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666668,
+   "n_times": 9824,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.159906
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p082/nirs/sub-p082_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666668,
+   "n_times": 5708,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.14047848000000002
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p083/nirs/sub-p083_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666668,
+   "n_times": 6512,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.16508751500000002
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p084/nirs/sub-p084_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666668,
+   "n_times": 10874,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.26529936
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p085/nirs/sub-p085_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666666,
+   "n_times": 7365,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.20005359
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p086/nirs/sub-p086_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666666,
+   "n_times": 5550,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.131050385
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p087/nirs/sub-p087_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666668,
+   "n_times": 9281,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.107308595
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p088/nirs/sub-p088_task-prototypeevaluation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 52,
+   "types": {
+    "fnirs_cw_amplitude": 52
+   },
+   "n_fnirs": 52,
+   "sfreq": 10.172526041666668,
+   "n_times": 7016,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.11145724500000001
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  }
+ ],
+ "n_bad": 0,
+ "types_total": {
+  "fnirs_cw_amplitude": 4576
+ },
+ "sfreqs": [
+  10.172526041666664,
+  10.172526041666666,
+  10.172526041666668,
+  10.17252604166667
+ ],
+ "annotations_total": 706,
+ "verdict": "LOAD_OK",
+ "seconds": 39.3
+}
