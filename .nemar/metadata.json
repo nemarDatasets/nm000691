@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "DLPFC fNIRS while evaluating physical, virtual and mixed-reality prototypes (Dybvik et al. 2025)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 88 participants who evaluated physical, virtual and mixed-reality prototypes while dorsolateral prefrontal cortex (DLPFC) activity was measured. The data were acquired with a continuous-wave NIRx system at 760 and 850 nm and are provided in BIDS-NIRS (SNIRF) format with event markers for a prototype evaluation task. The dataset supports study of how prototype fidelity and medium affect prefrontal brain activity in design evaluation.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx device at wavelengths of 760 and 850 nm during a prototype evaluation task. Each participant completed one recording with event markers (706 events across runs). Raw CW intensity was converted to SNIRF without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings over the dorsolateral prefrontal cortex from 88 participants who evaluated a power drill prototype in physical, virtual, or mixed-reality form. Data were acquired with an NIRx NIRSport2 system (760/850 nm) during a prototype evaluation task and are provided in BIDS-NIRS (SNIRF) format. The dataset supports investigation of differences in prefrontal brain activity across prototype representations.",
+  "methods_description": "Continuous-wave fNIRS was recorded with an NIRx NIRSport2 (8 sources, 8 detectors, 8 short channels, 760/850 nm, 10.17 Hz) using an EasyCap worn under a VR headset in the virtual and mixed-reality groups. Participants performed a prototype evaluation task followed by a design change task, with 1-back baseline blocks. Original NIRx recordings were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,10 +19,15 @@
       "term": "fNIRS"
     },
     {
+      "term": "Near-infrared spectroscopy"
+    },
+    {
       "term": "dorsolateral prefrontal cortex"
     },
     {
-      "term": "prototyping"
+      "term": "Prefrontal Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
     },
     {
       "term": "virtual reality"
@@ -31,12 +36,7 @@
       "term": "mixed reality"
     },
     {
-      "term": "design evaluation"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "prototyping"
     }
   ],
   "related_identifiers": [
@@ -87,5 +87,5 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "420bcc366b098c2bf7246e7590801e42628ddf5d17f20f2fcbba860a439aeeb3"
+  "source_hash": "3d42d0af0cf600de0293dd38f2553b9d851723337a80d3cbf6b587d4a47ca495"
 }
