@@ -26,5 +26,8 @@
       "URL": "https://osf.io/xh9yw"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1038/s41598-025-23557-z)."
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1038/s41598-025-23557-z).",
+  "EthicsApprovals": [
+    "Ethical approval was obtained from The Faculty of Engineering Research Ethics Committee at University of Bristol (Ref: 18404)."
+  ]
 }

@@ -6,5 +6,8 @@
   "NIRSDetectorOptodeCount": 14,
   "RecordingDuration": 574.095,
   "RecordingType": "continuous",
-  "Manufacturer": "NIRx Medizintechnik GmbH"
+  "Manufacturer": "NIRx Medizintechnik GmbH",
+  "ManufacturersModelName": "NIRSport2",
+  "NIRSPlacementScheme": "montage according to the 10-5 system, over BA44 (channels FC5-F5, FC5-FC3) (see README)",
+  "CapManufacturer": "EasyCap"
 }
