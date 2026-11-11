@@ -8,7 +8,12 @@
     "Units": "s"
   },
   "trial_type": {
-    "Description": "Condition / stimulus name as stored in the source file (SNIRF stim name, Homer CondNames or condition index, NIRx trigger code)"
+    "Description": "Condition / stimulus name as stored in the source file (SNIRF stim name, Homer CondNames or condition index, NIRx trigger code)",
+    "Levels": {
+      "1": "prototype evaluation task (start/end)",
+      "2": "design change task (start/end)",
+      "3": "questions or one-back routine"
+    }
   },
   "value": {
     "Description": "Stimulus amplitude / marker value as stored in the source file"
