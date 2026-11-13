@@ -2,7 +2,7 @@
 
 - Paper: Henrikke Dybvik (first author) (2025). Users evaluating physical, virtual, and mixed reality prototypes exhibit differential DLPFC brain activity. Scientific Reports. https://doi.org/10.1038/s41598-025-23557-z
 - Association: confirmed (data statement: OSF project 'The 21st Century Prototyping Affordance study' by the paper's two authors (record has no description) / deposit ReferencesAndLinks [...]; N: 103 participated, 15 discarded, final N = 88 (Physical 30, Virtual 30, MR 28) / deposit 88 sub-* folders, 88 SNIRF; task: prototype evaluation task then design change task (power drill), 1-back baselines / deposit TaskName prototypeevaluation (88); device: NIRx NIRSport2, 8 sources, 8 detectors, 8 short channels, 760/850 nm, 10.17 Hz / deposit NIRx, 8 sources, 14 detectors, 26 pairs per file, 760/850 nm, 1 [...]; authors: Dybvik H, Snider C (Sci Rep 2025) / deposit Authors: Dybvik, Henrikke; Snider, Chris (OSF creators)).
-- Match made by the facts lane against commit 91b03ed7b0720348ac588ef11dfec5032fb2692b; written into the deposit by the paperenrich writer lane (subagent 9150a19c).
+- Checked against commit 91b03ed7b072 of this dataset.
 - Licence of the copy used: CC-BY.
 - Quotes are verbatim from the paper/report; quotes that the privacy screen flags are withheld (source/page kept).
 - Verdicts: agree = same value; fill = stated by the paper/report, missing in the deposit; disagree = different value (the data are kept; see README Known issues).
