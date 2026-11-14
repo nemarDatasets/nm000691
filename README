@@ -1,4 +1,6 @@
-# DLPFC fNIRS while evaluating physical, virtual and mixed-reality prototypes (Dybvik et al. 2025)
+# DLPFC fNIRS with motion while evaluating physical, virtual or mixed-reality prototypes (Dybvik et al. 2025)
+
+[![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1038%2Fs41598--025--23557--z-blue)](https://doi.org/10.1038/s41598-025-23557-z)
 
 Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
