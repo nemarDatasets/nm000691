@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "DLPFC fNIRS while evaluating physical, virtual and mixed-reality prototypes (Dybvik et al. 2025)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of dorsolateral prefrontal cortex activity from 88 participants who evaluated a power drill prototype in physical, virtual, or mixed-reality form. Recordings were made with a NIRx NIRSport2 system at 760 and 850 nm and are provided in BIDS-NIRS format as SNIRF files. The task was a prototype evaluation followed by a design change task, with 1-back baselines. The dataset supports comparison of prefrontal brain activity across prototype modalities.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRSport2 system (8 sources, 8 detectors, 8 short channels, 760/850 nm, about 10.17 Hz) using an EasyCap with a 10-5 montage over the left and right dorsolateral prefrontal cortex. In the Virtual and MR groups the cap was worn under a VR headset. Participants completed a prototype evaluation task and a design change task, separated by 1-back baseline blocks.",
+  "title": "DLPFC fNIRS with motion while evaluating physical, virtual or mixed-reality prototypes (Dybvik et al. 2025)",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 88 participants who evaluated a power drill prototype in a physical, virtual, or mixed-reality condition. Recordings were acquired with an NIRx NIRSport2 system (760/850 nm) over the dorsolateral prefrontal cortex and converted to BIDS-NIRS in SNIRF format. The data support comparison of prefrontal brain activity across prototype modalities during design evaluation.",
+  "methods_description": "Continuous-wave fNIRS was recorded with an NIRx NIRSport2 (8 sources, 8 detectors, 8 short channels, 760/850 nm, 10.17 Hz) in a cap worn under a VR headset for the virtual and mixed-reality groups. Participants completed a prototype evaluation task and a design change task with a power drill, with 1-back baseline blocks. Final N = 88 (Physical 30, Virtual 30, MR 28).",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,22 +19,13 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "Prefrontal Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
-    },
-    {
-      "term": "Virtual Reality",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000076142"
+      "term": "dorsolateral prefrontal cortex"
     },
     {
       "term": "mixed reality"
+    },
+    {
+      "term": "virtual reality"
     },
     {
       "term": "prototyping"
@@ -65,13 +56,19 @@
       "relation_type": "IsDescribedBy"
     }
   ],
+  "funding_references": [
+    {
+      "funder_name": "EPSRC",
+      "award_number": "EP/W024152/1"
+    }
+  ],
   "resource_type_general": "Dataset",
   "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
   "sizes": [
-    "2.00 GB (191 files)"
+    "2.00 GB (192 files)"
   ],
   "formats": [
     ".bin",
@@ -91,11 +88,5 @@
     ".txt",
     ".zip"
   ],
-  "funding_references": [
-    {
-      "funder_name": "EPSRC",
-      "award_number": "EP/W024152/1"
-    }
-  ],
-  "source_hash": "93f8bbd605f53618c31cf8fbeddcf7766ba558ba2728c3cd247f4f566eb6b35e"
+  "source_hash": "1f3382bda2c2d944869f56e06fa26eac4bc2e9cd830e54cb82726751d35c0b79"
 }
