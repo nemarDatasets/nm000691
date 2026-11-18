@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "DLPFC fNIRS with motion while evaluating physical, virtual or mixed-reality prototypes (Dybvik et al. 2025)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 88 participants who evaluated a power drill prototype in a physical, virtual, or mixed-reality condition. Recordings were acquired with an NIRx NIRSport2 system (760/850 nm) over the dorsolateral prefrontal cortex and converted to BIDS-NIRS in SNIRF format. The data support comparison of prefrontal brain activity across prototype modalities during design evaluation.",
-  "methods_description": "Continuous-wave fNIRS was recorded with an NIRx NIRSport2 (8 sources, 8 detectors, 8 short channels, 760/850 nm, 10.17 Hz) in a cap worn under a VR headset for the virtual and mixed-reality groups. Participants completed a prototype evaluation task and a design change task with a power drill, with 1-back baseline blocks. Final N = 88 (Physical 30, Virtual 30, MR 28).",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of the dorsolateral prefrontal cortex from 88 participants who evaluated a power drill prototype in physical, virtual, or mixed-reality form. Continuous-wave data were acquired with a NIRx system at 760 and 850 nm during a prototype evaluation task with motion. The data are converted to BIDS-NIRS (SNIRF) and accompany a study comparing DLPFC brain activity across prototype types.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRSport2 system (760/850 nm, about 10.17 Hz) using a 10-5 system montage over the prefrontal cortex. Participants performed a prototype evaluation task followed by a design change task, with 1-back baselines. Raw SNIRF files were converted to BIDS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,13 +22,13 @@
       "term": "dorsolateral prefrontal cortex"
     },
     {
-      "term": "mixed reality"
+      "term": "prototyping"
     },
     {
       "term": "virtual reality"
     },
     {
-      "term": "prototyping"
+      "term": "mixed reality"
     },
     {
       "term": "design evaluation"
@@ -88,5 +88,5 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "1f3382bda2c2d944869f56e06fa26eac4bc2e9cd830e54cb82726751d35c0b79"
+  "source_hash": "9811079761f8f1f237edae0f39f460365dced24a0d4f19c28d934cec746ee9e3"
 }
