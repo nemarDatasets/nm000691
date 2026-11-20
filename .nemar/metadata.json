@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "DLPFC fNIRS with motion while evaluating physical, virtual or mixed-reality prototypes (Dybvik et al. 2025)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 88 participants who evaluated a power drill prototype in physical, virtual reality, or mixed-reality form. Continuous-wave NIRx recordings (760/850 nm) cover the dorsolateral prefrontal cortex and are provided in BIDS-NIRS (SNIRF) format together with event markers. The data support comparison of prefrontal brain activity across prototype modalities during design evaluation.",
-  "methods_description": "fNIRS data were acquired with a NIRx NIRSport2 system (760 and 850 nm, 10.17 Hz) using an EasyCap montage following the 10-5 system over the prefrontal cortex, including short-separation channels. Participants performed a prototype evaluation task and a design change task with 1-back baselines. Recordings were converted from the original release to BIDS-NIRS SNIRF without filtering or resampling.",
+  "title": "The 21st Century Prototyping Affordance study (fNIRS)",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 88 participants who evaluated physical, virtual, or mixed-reality prototypes of a power drill. Recordings target the dorsolateral prefrontal cortex and were acquired with a NIRx NIRSport2 system at 760 and 850 nm. The data are a BIDS-NIRS (SNIRF) conversion of the public OSF release, and they support research on how prototype medium affects prefrontal brain activity during design evaluation.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRSport2 (760/850 nm, ~10.17 Hz) using an EasyCap with a 10-5 montage over the prefrontal cortex. The cap was worn under a VR headset in the virtual and mixed-reality groups. Participants completed a prototype evaluation task and a design change task with 1-back baselines. Raw continuous-wave intensity was converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -86,7 +86,8 @@
     ".snirf",
     ".tsv",
     ".txt",
+    ".yml",
     ".zip"
   ],
-  "source_hash": "5ce7aab7cb3e48dea524bf942a3f5a4d6f7342979eff62023bbaee0e797fdaf9"
+  "source_hash": "ed28c5211c2337d3b50f5297adbe51b20a580b459f4b72767e71d9886b933c1a"
 }
