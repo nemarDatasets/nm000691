@@ -1,5 +1,5 @@
 {
-  "Name": "The 21st Century Prototyping Affordance study (fNIRS)",
+  "Name": "The 21st Century Prototyping Affordance study",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -22,7 +22,7 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.17605/osf.io/xh9yw",
+      "DOI": "10.17605/osf.io/xh9yw",
       "URL": "https://osf.io/xh9yw"
     }
   ],
@@ -33,5 +33,5 @@
   "Funding": [
     "EPSRC, EP/W024152/1"
   ],
-  "Version": "1.0.13"
+  "Version": "1.0.14"
 }

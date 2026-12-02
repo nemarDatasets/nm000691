@@ -1,4 +1,4 @@
-# DLPFC fNIRS with motion while evaluating physical, virtual or mixed-reality prototypes (Dybvik et al. 2025)
+# The 21st Century Prototyping Affordance study
 
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1038%2Fs41598--025--23557--z-blue)](https://doi.org/10.1038/s41598-025-23557-z)
 
@@ -7,6 +7,11 @@ NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SN
 ## Original description (repository metadata, shortened)
 
 The 'right' arrow button is currently used to skip routines in this
+
+
+## Citation and contact
+
+Dybvik, Henrikke, Snider, Chris. "The 21st Century Prototyping Affordance study". https://osf.io/xh9yw. This deposit is a signal-identical BIDS conversion of that release.
 
 ## Source
 
@@ -17,6 +22,17 @@ The 'right' arrow button is currently used to skip routines in this
 - Publication year: 2024
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
 - Associated paper: doi:10.1038/s41598-025-23557-z (Users evaluating physical, virtual, and mixed reality prototypes exhibit differential DLPFC brain activity) [paper link (confirmed, reverse)]
+
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: Ethical approval was obtained from The Faculty of Engineering Research Ethics Committee at University of Bristol (Ref: 18404)..
+
+
+## At a glance
+
+- 88 participant(s); 88 SNIRF recording(s); task(s): prototypeevaluation; device (sidecar): NIRx Medizintechnik GmbH NIRSport2; sampling 10.1725 Hz (conversion is signal-identical; details in Conversion below).
 
 ## Contents of this copy
 
@@ -63,14 +79,12 @@ The 'right' arrow button is currently used to skip routines in this
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 2 outlier recordings.
-- sourcedata/paper/10.1038_s41598-025-23557-z.pdf: open-access PDF of the paper (CC-BY).
 
 ## Paper and verification
 
 - Paper: Henrikke Dybvik (first author) (2025). Users evaluating physical, virtual, and mixed reality prototypes exhibit differential DLPFC brain activity. Scientific Reports. https://doi.org/10.1038/s41598-025-23557-z
 - Association with this dataset: confirmed (data statement: OSF project 'The 21st Century Prototyping Affordance study' by the paper's two authors (record has no description) / deposit ReferencesAndLinks [...]; N: 103 participated, 15 discarded, final N = 88 (Physical 30, Virtual 30, MR 28) / deposit 88 sub-* folders, 88 SNIRF; task: prototype evaluation task then design change task (power drill), 1-back baselines / deposit TaskName prototypeevaluation (88); device: NIRx NIRSport2, 8 sources, 8 detectors, 8 short channels, 760/850 nm, 10.17 Hz / deposit NIRx, 8 sources, 14 detectors, 26 pairs per file, 760/850 nm, 1 [...]; authors: Dybvik H, Snider C (Sci Rep 2025) / deposit Authors: Dybvik, Henrikke; Snider, Chris (OSF creators)).
 - Checked against this deposit at commit 91b03ed7b072 (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
-- Copy in this deposit: sourcedata/paper/10.1038_s41598-025-23557-z.pdf, sourcedata/paper/10.1038_s41598-025-23557-z.txt (CC-BY; see sourcedata/paper/LICENSE.txt).
 - Agrees (4): device.make (NIRx); device.wavelengths_nm (760, 850); device.sampling_rate_hz (10.17); placement.n_sources (8).
 - Filled in from the paper (4): CapManufacturer = EasyCap in *_nirs.json (88 files) (doi:10.1038/s41598-025-23557-z, page 11, paragraph 48; note: worn under a VR headset in the Virtual and MR groups); ManufacturersModelName = NIRSport2 in *_nirs.json (88 files) (doi:10.1038/s41598-025-23557-z, page 11, paragraph 48; note: spelled 'NirSport2' in the paper; Aurora acquisition software); NIRSPlacementScheme = montage according to the 10-5 system, over BA44 (channels FC5-F5, FC5-FC3) (see README) in *_nirs.json (88 files) (doi:10.1038/s41598-025-23557-z, page 11, paragraph 49; rule: descriptive); EthicsApprovals = Ethical approval was obtained from The Faculty of Engineering Research Ethics Committee at University of Bristol (Ref: 1 [...] in dataset_description.json (doi:10.1038/s41598-025-23557-z, page 12, paragraph 61).
 - Stated by the paper, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (7): device.short_separation (yes); device.n_short (8); placement.regions (left and right dorsolateral prefrontal cortex (BA 9 and 46), BA44 (channels FC5- [...]); participants.age_mean (physical: 32.07; virtual: 26.9; mixed_reality: 32.32); participants.age_sd (physical: 12.77; virtual: 7.49; mixed_reality: 8.79); participants.age_unit (years); participants.population (adults).

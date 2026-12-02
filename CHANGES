@@ -1,3 +1,13 @@
+1.0.14 2026-12-02
+  - Enrichment: Name 'The 21st Century Prototyping Affordance study (fNIRS)' -> author title.
+  - Enrichment: SourceDatasets DOI bare.
+  - Enrichment: README citation section.
+  - Enrichment: README licence/ethics status.
+  - Enrichment: README at-a-glance.
+  - Enrichment: removed 4 doc/image files.
+  - Enrichment: removed stale file reference sourcedata/paper/10.1038_s41598-025-23557-z.pdf from README.
+  - Version in dataset_description.json set to 1.0.14 (was 1.0.13).
+
 1.0.13
   - Removed the remaining notes that described this dataset as unpublished (sourcedata/README, code/ notes); the licence of the source permits redistribution
 
