@@ -1,12 +1,12 @@
 # sourcedata of this NEMAR copy
 
-## osf_xh9yw/: the original release, exactly as downloaded
+## osf_xh9yw/: the original release, original data archive (auxiliary document/image files removed)
 
 - Source: osf osf:xh9yw, DOI https://doi.org/10.17605/osf.io/xh9yw, URL https://osf.io/xh9yw
 - Title (repository metadata): The 21st Century Prototyping Affordance study
 - Retrieved: 2026-11-04T00:32:28Z by the fNIRS census downloader (files fetched from the repository API; the repository checksum of each file was checked at download where the repository publishes one).
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode); see LICENCE-source.txt.
-- Files: 101 of 101 original files (1,682,473,766 of 1,682,473,766 bytes), same relative paths as released. Archives are kept as released (not unpacked).
+- Files: 95 of 101 original files included (`data/fnirs_data/fnirsdata.zip` and five auxiliary image/texture files are omitted from this NEMAR deposit and remain available from the upstream CC-BY-4.0 OSF release https://osf.io/xh9yw).
 - Checksums: osf_xh9yw/MANIFEST.tsv lists path, bytes, sha256 and md5 of every included file and the repository checksum (match / n/a when the repository publishes none). Repository checksum checks: {"repo_checksum_sha256_match": 101}.
 - Download receipts of our downloader (DONE, receipt.json, *.verified checksum files: 103 files) are not part of the release and are not included.
 
@@ -19,5 +19,5 @@ Every original file was screened (archives and office files member by member, HD
 
 ## paper/
 
-- 10.1038_s41598-025-23557-z.pdf: Users evaluating physical, virtual, and mixed reality prototypes exhibit differential DLPFC brain activity (https://doi.org/10.1038/s41598-025-23557-z), publishedVersion, licence CC-BY; licence statement and source in paper/LICENSE.txt.
+- Paper PDF omitted from this copy (text extract in paper/10.1038_s41598-025-23557-z.txt): Users evaluating physical, virtual, and mixed reality prototypes exhibit differential DLPFC brain activity (https://doi.org/10.1038/s41598-025-23557-z), CC-BY; licence statement in paper/LICENSE.txt.
 

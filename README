@@ -15,6 +15,8 @@ Dybvik, Henrikke, Snider, Chris. "The 21st Century Prototyping Affordance study"
 
 ## Source
 
+- Note on omitted source archive and dates: the original source archive `fnirsdata.zip` and five auxiliary image/texture files are omitted from `sourcedata/osf_xh9yw/` in this NEMAR deposit and remain available from the upstream OSF release (https://osf.io/xh9yw, CC-BY-4.0). `MeasurementDate` tags in the 88 converted SNIRF recordings were coarsened to year-only (`2024-01-01`) so no day-level acquisition dates are retained in the recording headers.
+
 - Repository: osf (osf:xh9yw)
 - Dataset DOI: https://doi.org/10.17605/osf.io/xh9yw
 - URL: https://osf.io/xh9yw
@@ -24,9 +26,9 @@ Dybvik, Henrikke, Snider, Chris. "The 21st Century Prototyping Affordance study"
 - Associated paper: doi:10.1038/s41598-025-23557-z (Users evaluating physical, virtual, and mixed reality prototypes exhibit differential DLPFC brain activity) [paper link (confirmed, reverse)]
 
 
-## Licence and ethics status (2026-12-01)
+## Licence and ethics status (2026-12-02)
 
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
 - Ethics approvals recorded in dataset_description.json: Ethical approval was obtained from The Faculty of Engineering Research Ethics Committee at University of Bristol (Ref: 18404)..
 
 
@@ -75,7 +77,7 @@ Dybvik, Henrikke, Snider, Chris. "The 21st Century Prototyping Affordance study"
 
 ## Source data, code and quality checks (version 1.0.2)
 
-- sourcedata/osf_xh9yw/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- sourcedata/osf_xh9yw/: the original release files original data archive (auxiliary document/image files removed) (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 2 outlier recordings.
