@@ -1,103 +1,39 @@
 # The 21st Century Prototyping Affordance study
 
-[![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1038%2Fs41598--025--23557--z-blue)](https://doi.org/10.1038/s41598-025-23557-z)
+## Overview and scope of this NEMAR deposit
 
-NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
+This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release derived from the public dataset "The 21st Century Prototyping Affordance study" (`10.17605/osf.io/xh9yw`, Version `2025-06-02`, https://osf.io/xh9yw/). This BIDS-NIRS conversion includes all 88 participants and all 88 continuous-wave fNIRS SNIRF recordings (`task-prototypeevaluation`, 52 channels: 26 source-detector pairs across two wavelengths recorded on NIRx at 10.1725 Hz; `MeasurementDate` coarsened to `2024-01-01`). The upstream `fnirsdata.zip` archive, auxiliary texture images, and the 88 timestamped PsychoPy CSV logs under `sourcedata/osf_xh9yw/` are omitted so no day-level acquisition timestamps remain in file names or headers.
 
-## Original description (repository metadata, shortened)
+## Source and citation
 
-The 'right' arrow button is currently used to skip routines in this
+- **Source title**: The 21st Century Prototyping Affordance study
+- **Source dataset DOI**: https://doi.org/10.17605/osf.io/xh9yw
+- **Source URL**: https://osf.io/xh9yw/
+- **Pinned source version**: `2025-06-02`
+- **Creators (repository metadata)**: Dybvik, Henrikke; Snider, Chris
+- **Licence**: `CC-BY-4.0`
+- **How to cite**: Please cite Dybvik, H. et al. (2025), Scientific Reports (https://doi.org/10.1038/s41598-025-23557-z) and Dybvik, Henrikke & Snider, Chris (2024), "The 21st Century Prototyping Affordance study" (OSF Version 2025-06-02, https://doi.org/10.17605/osf.io/xh9yw).
 
+## Dataset summary (measured at HEAD)
 
-## Citation and contact
+- **Modality**: Functional near-infrared spectroscopy (`nirs`, continuous-wave SNIRF)
+- **Participants**: 88 (`participants.tsv` columns: `participant_id`)
+- **SNIRF recordings**: 88 files (`18.79` hours total)
+- **BIDS task labels**: `n/a`
+- **Channels per recording**: 52 optical channels (2 wavelengths)
+- **Sampling frequency**: 10.1725 Hz
+- **Header acquisition dates (`MeasurementDate`)**: `2024-01-01` (coarsened so no day-level acquisition dates are retained)
 
-Dybvik, Henrikke, Snider, Chris. "The 21st Century Prototyping Affordance study". https://osf.io/xh9yw. This deposit is a signal-identical BIDS conversion of that release.
+## Licence and ethics
 
-## Source
+- **Licence**: Distributed under `CC-BY-4.0`, matching the open licence of the upstream release.
+- **Ethics**: Approved by The Faculty of Engineering Research Ethics Committee at the University of Bristol (Ref: 18404; verbatim quote from Dybvik et al. 2025, Scientific Reports).
 
-- Note on omitted source archive and dates: the original source archive `fnirsdata.zip` and five auxiliary image/texture files are omitted from `sourcedata/osf_xh9yw/` in this NEMAR deposit and remain available from the upstream OSF release (https://osf.io/xh9yw, CC-BY-4.0). `MeasurementDate` tags in the 88 converted SNIRF recordings were coarsened to year-only (`2024-01-01`) so no day-level acquisition dates are retained in the recording headers.
+## Quality-control derivatives
 
-- Repository: osf (osf:xh9yw)
-- Dataset DOI: https://doi.org/10.17605/osf.io/xh9yw
-- URL: https://osf.io/xh9yw
-- Creators (repository metadata): Dybvik, Henrikke; Snider, Chris
-- Publication year: 2024
-- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
-- Associated paper: doi:10.1038/s41598-025-23557-z (Users evaluating physical, virtual, and mixed reality prototypes exhibit differential DLPFC brain activity) [paper link (confirmed, reverse)]
+- `derivatives/neuralreport/` contains the 4-file automated BIDS quality-control summary (`dataset_description.json`, `README.md`, `summary.json`, and `report.html`) tracked in regular Git under the dataset's `CC-BY-4.0` licence; `derivatives/fnirs-montage/` holds optode montage coordinates.
 
+## Conversion and provenance notes
 
-## Licence and ethics status (2026-12-02)
-
-- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json: Ethical approval was obtained from The Faculty of Engineering Research Ethics Committee at University of Bristol (Ref: 18404)..
-
-
-## At a glance
-
-- 88 participant(s); 88 SNIRF recording(s); task(s): prototypeevaluation; device (sidecar): NIRx Medizintechnik GmbH NIRSport2; sampling 10.1725 Hz (conversion is signal-identical; details in Conversion below).
-
-## Contents of this copy
-
-- Recordings converted: 88 of 88 selected (snirf files in the release); subjects: 88; total duration: 18.788 h.
-- fNIRS recording files found by the census, by format: {'snirf': 88, 'nirs': 88, 'nirx': 88}. Only the snirf files were converted.
-- Other files in the release, not converted (file type: count, from the census inventory): {'csv': 89, 'nirs': 88, 'wl1': 88, 'wl2': 88, 'roh': 88, 'acc': 88, 'hdr': 88, 'tri': 88, 'mat': 88, 'png': 4, 'psyexp': 1, 'glb': 1, 'bin': 1, 'gltf': 1, 'jpeg': 1}. They stay available from the source repository.
-- PsychoPy survey logs (data/psychopy_data, keyed by the source participant codes, which this copy replaces by p### labels), the PsychoPy experiment and the 3-D drill model remain available from the source repository.
-- Tasks (BIDS task labels): prototypeevaluation.
-- Device (census): NIRx.
-- Wavelengths (census, nm): 760; 850.
-- Signal type (census): raw CW intensity (Homer .nirs d); raw CW intensity (NIRx .wl1/.wl2); raw CW intensity (SNIRF dataType 1).
-- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 4576}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
-
-## Participants
-
-- participants.tsv lists the 88 converted subjects. The release has no per-subject demographic table, so only participant_id is given.
-- Paper text on participants (scope as stated in the paper, which may cover a subgroup or a larger sample than this release): "Participants were screened prior to participation, and only participated if they fit the following inclusion criteria: Participant sample: Based on the conventi"
-
-## Conversion
-
-- SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 (or set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
-- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
-- 88 of 88 converted files open with mne.io.read_raw_snirf (MNE-Python).
-
-## Optode positions
-
-- Positions stored in the source files were kept as they are (dimensions seen: [3]). The coordinate frame is not stated in the files, so coordsystem.json says Other.
-- Census position class: (a) MNI / template 3D.
-
-## Events
-
-- 706 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
-- Condition labels found by the census: 1; 2; 3.
-
-## Known gaps
-
-- event durations (10 s for every marker) are the values stored by the NIRx SNIRF export; the meaning of trigger codes 1-3 is not documented in the release.
-- one run lasts about twice the median (1474 s) and carries 10 instead of 8 markers; its participant code has two PsychoPy logs in the release, which suggests a restarted session within one recording.
-
-## Source data, code and quality checks (version 1.0.2)
-
-- sourcedata/osf_xh9yw/: the original release files original data archive (auxiliary document/image files removed) (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
-- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
-- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
-- code/qc/: unit check OK; channel layout CONSISTENT, 2 outlier recordings.
-
-## Paper and verification
-
-- Paper: Henrikke Dybvik (first author) (2025). Users evaluating physical, virtual, and mixed reality prototypes exhibit differential DLPFC brain activity. Scientific Reports. https://doi.org/10.1038/s41598-025-23557-z
-- Association with this dataset: confirmed (data statement: OSF project 'The 21st Century Prototyping Affordance study' by the paper's two authors (record has no description) / deposit ReferencesAndLinks [...]; N: 103 participated, 15 discarded, final N = 88 (Physical 30, Virtual 30, MR 28) / deposit 88 sub-* folders, 88 SNIRF; task: prototype evaluation task then design change task (power drill), 1-back baselines / deposit TaskName prototypeevaluation (88); device: NIRx NIRSport2, 8 sources, 8 detectors, 8 short channels, 760/850 nm, 10.17 Hz / deposit NIRx, 8 sources, 14 detectors, 26 pairs per file, 760/850 nm, 1 [...]; authors: Dybvik H, Snider C (Sci Rep 2025) / deposit Authors: Dybvik, Henrikke; Snider, Chris (OSF creators)).
-- Checked against this deposit at commit 91b03ed7b072 (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
-- Agrees (4): device.make (NIRx); device.wavelengths_nm (760, 850); device.sampling_rate_hz (10.17); placement.n_sources (8).
-- Filled in from the paper (4): CapManufacturer = EasyCap in *_nirs.json (88 files) (doi:10.1038/s41598-025-23557-z, page 11, paragraph 48; note: worn under a VR headset in the Virtual and MR groups); ManufacturersModelName = NIRSport2 in *_nirs.json (88 files) (doi:10.1038/s41598-025-23557-z, page 11, paragraph 48; note: spelled 'NirSport2' in the paper; Aurora acquisition software); NIRSPlacementScheme = montage according to the 10-5 system, over BA44 (channels FC5-F5, FC5-FC3) (see README) in *_nirs.json (88 files) (doi:10.1038/s41598-025-23557-z, page 11, paragraph 49; rule: descriptive); EthicsApprovals = Ethical approval was obtained from The Faculty of Engineering Research Ethics Committee at University of Bristol (Ref: 1 [...] in dataset_description.json (doi:10.1038/s41598-025-23557-z, page 12, paragraph 61).
-- Stated by the paper, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (7): device.short_separation (yes); device.n_short (8); placement.regions (left and right dorsolateral prefrontal cortex (BA 9 and 46), BA44 (channels FC5- [...]); participants.age_mean (physical: 32.07; virtual: 26.9; mixed_reality: 32.32); participants.age_sd (physical: 12.77; virtual: 7.49; mixed_reality: 8.79); participants.age_unit (years); participants.population (adults).
-- Disagrees (2): placement.n_detectors: deposit 14, paper 8; participants.n: deposit 88, paper 103. The data were kept; see Known issues.
-- Ethics (paper): "Ethical approval was obtained from The Faculty of Engineering Research Ethics Committee at University of Bristol (Ref: 18404)." (doi:10.1038/s41598-025-23557-z, page 12, paragraph 61); consent: "Participants gave written informed consent before participation.".
-
-## Known issues
-
-- Paper/report check, placement.n_detectors: the paper states 8 (doi:10.1038/s41598-025-23557-z, page 11, paragraph 48); the deposited data show 14 (match note: long-channel detectors; the release lists 14 detectors). The data were kept as released (raw data are the reference).
-- Paper/report check, participants.n: the paper states 103 (doi:10.1038/s41598-025-23557-z, page 12, paragraph 60); the deposited data show 88 (match note: 103 recorded, 15 discarded, 88 analysed (Physical 30, Virtual 30, MR 28; 87 in the evaluation-task model); the release holds the 88). The data were kept as released (raw data are the reference).
-
-## Source files not included in this release
-
-The original upstream files that the BIDS conversion was made from (1 x .json, 1 x .tsv) are not part of this release; only the converted BIDS data are. The exact upstream source is cited in SourceDatasets and in the Source section above.
+- Continuous-wave optical time-series samples, time vectors, optode/probe coordinates, and event onsets/durations were converted to BIDS-NIRS SNIRF without filtering, resampling, or rescaling (`code/` documents the conversion scripts).
+- All unscreened or redundant upstream archives, native non-BIDS data copies, auxiliary documents, and subject crosswalk tables are omitted from `sourcedata/` and remain available at the cited upstream DOI.

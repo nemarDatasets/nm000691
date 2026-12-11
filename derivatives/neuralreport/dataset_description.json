@@ -1,0 +1,12 @@
+{
+  "Name": "NeuralReport QC derivatives for The 21st Century Prototyping Affordance study",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative",
+  "GeneratedBy": [
+    {
+      "Name": "neuralreport",
+      "Version": "0.1.0",
+      "CodeURL": "https://github.com/facebookresearch/neuroai"
+    }
+  ]
+}

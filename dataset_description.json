@@ -9,7 +9,7 @@
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.17605/osf.io/xh9yw",
-    "https://osf.io/xh9yw",
+    "https://osf.io/xh9yw/",
     "https://doi.org/10.1038/s41598-025-23557-z"
   ],
   "GeneratedBy": [
@@ -23,15 +23,16 @@
   "SourceDatasets": [
     {
       "DOI": "10.17605/osf.io/xh9yw",
-      "URL": "https://osf.io/xh9yw"
+      "URL": "https://osf.io/xh9yw/",
+      "Version": "2025-06-02"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1038/s41598-025-23557-z).",
+  "HowToAcknowledge": "Please cite Dybvik, H. et al. (2025), Scientific Reports (https://doi.org/10.1038/s41598-025-23557-z) and Dybvik, Henrikke & Snider, Chris (2024), \"The 21st Century Prototyping Affordance study\" (OSF Version 2025-06-02, https://doi.org/10.17605/osf.io/xh9yw).",
   "EthicsApprovals": [
     "Ethical approval was obtained from The Faculty of Engineering Research Ethics Committee at University of Bristol (Ref: 18404)."
   ],
   "Funding": [
     "EPSRC, EP/W024152/1"
   ],
-  "Version": "1.0.16"
+  "Version": "1.0.17"
 }
