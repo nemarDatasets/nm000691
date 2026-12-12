@@ -1,4 +1,4 @@
-1.0.17 2026-12-11
+1.0.17 2026-12-12
   - Name set to "The 21st Century Prototyping Affordance study" with matching README heading and .nemar/metadata.json title.
   - Pinned exact versioned SourceDatasets DOI (10.17605/osf.io/xh9yw, Version 2025-06-02) and creator metadata.
   - Quarantined and removed 99 non-BIDS sourcedata/code clutter file(s) at HEAD and added .gitattributes keeping text/HTML metadata in regular Git.
