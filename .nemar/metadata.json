@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The 21st Century Prototyping Affordance study",
-  "description": "This dataset contains continuous-wave functional near-infrared spectroscopy (fNIRS) recordings from 88 participants who evaluated prototypes in a study of prototyping affordances. The study compared physical, virtual, and mixed reality prototypes, with a focus on prefrontal brain activity. The data are provided in BIDS-NIRS format (SNIRF) with 52 channels recorded at about 10.17 Hz, and are derived from the public OSF release.",
-  "methods_description": "fNIRS data were recorded with a NIRx continuous-wave system using 26 source-detector pairs at two wavelengths (52 channels) at 10.1725 Hz while participants completed a prototype evaluation task. Recordings were converted to BIDS-NIRS SNIRF without filtering, resampling, or rescaling. Measurement dates were coarsened to remove day-level timestamps.",
+  "description": "A BIDS-NIRS conversion of the 21st Century Prototyping Affordance study. It contains continuous-wave fNIRS recordings from 88 participants who evaluated physical, virtual, and mixed reality prototypes. Recordings were made on a NIRx system with 52 channels (26 source-detector pairs, two wavelengths) at about 10.17 Hz and are stored in SNIRF format. The data support research on prefrontal brain activity during prototype evaluation in design engineering.",
+  "methods_description": "Continuous-wave fNIRS was recorded on a NIRx system with 26 source-detector pairs (52 channels, two wavelengths) at 10.1725 Hz during the prototype evaluation task. Data were converted to BIDS-NIRS SNIRF without filtering, resampling, or rescaling. The measurement date was coarsened to 2024-01-01.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,13 +25,13 @@
       "term": "prototyping"
     },
     {
-      "term": "mixed reality"
+      "term": "design engineering"
     },
     {
       "term": "dorsolateral prefrontal cortex"
     },
     {
-      "term": "design evaluation"
+      "term": "mixed reality"
     }
   ],
   "related_identifiers": [
@@ -81,5 +81,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "c2d1cc8655c40f6d3f6bb5df828a14fcb3bb9e60d2d95916752acbb9e0f731ff"
+  "source_hash": "695363f1b1e09e924a50856dfa194181e9f3eaf373d437bed03e1f58a4437d31"
 }
