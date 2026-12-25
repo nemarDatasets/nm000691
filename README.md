@@ -1,5 +1,7 @@
 # The 21st Century Prototyping Affordance study
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 ## Overview and scope of this NEMAR deposit
 
 This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release derived from the public dataset "The 21st Century Prototyping Affordance study" (`10.17605/osf.io/xh9yw`, Version `2025-06-02`, https://osf.io/xh9yw/). This BIDS-NIRS conversion includes all 88 participants and all 88 continuous-wave fNIRS SNIRF recordings (`task-prototypeevaluation`, 52 channels: 26 source-detector pairs across two wavelengths recorded on NIRx at 10.1725 Hz (10.17 Hz); `MeasurementDate` coarsened to `2024-01-01`). The upstream `fnirsdata.zip` archive, auxiliary texture images, and the 88 timestamped PsychoPy CSV logs from the upstream OSF archive are omitted so no day-level acquisition timestamps remain in file names or headers.
