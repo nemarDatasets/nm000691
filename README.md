@@ -46,7 +46,7 @@ This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release d
 
 ## Experiment and task
 
-Human participants evaluated prototypes in the `prototypeevaluation` task while continuous-wave fNIRS (52 channels, 26 source-detector pairs across two wavelengths, NIRx at 10.1725 Hz) was recorded. Event markers and durations for each recording are stored in `*_task-prototypeevaluation_events.tsv` with descriptions in `task-prototypeevaluation_events.json`. For full experimental protocol, prototype conditions, and behavioral outcomes, see Dybvik et al. (2025), Scientific Reports (https://doi.org/10.1038/s41598-025-23557-z).
+Human participants evaluated physical/virtual prototyping affordance conditions in the `prototypeevaluation` task while continuous-wave fNIRS (52 channels, 26 source-detector pairs across two wavelengths, NIRx at 10.1725 Hz, optode positions in `*_optodes.tsv` and `derivatives/fnirs-montage/`) was recorded across structured evaluation trials. Event markers and durations for each recording are stored in `*_task-prototypeevaluation_events.tsv` with descriptions in `task-prototypeevaluation_events.json`. For full experimental protocol, prototype conditions, and behavioral outcomes, see Dybvik et al. (2025), Scientific Reports (https://doi.org/10.1038/s41598-025-23557-z).
 
 ## Participants
 
@@ -54,4 +54,4 @@ Human participants evaluated prototypes in the `prototypeevaluation` task while 
 
 ## Known issues
 
-Earlier revisions noted minor discrepancies between the published paper and the upstream archive as well as two recordings flagged as outliers during automated quality control; see `CHANGES` and `derivatives/neuralreport/report.html` for current status and signal-quality metrics.
+Earlier revisions noted minor discrepancies between the published paper (Dybvik et al., 2025) and the upstream OSF archive (`10.17605/osf.io/xh9yw`, where raw data are kept as released), as well as two recordings flagged as signal-quality outliers during automated QC; exact per-recording metrics are summarized in `derivatives/neuralreport/report.html` and `derivatives/neuralreport/summary.json`, and version history is recorded in `CHANGES`.
