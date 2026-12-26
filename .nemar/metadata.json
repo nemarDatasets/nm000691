@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The 21st Century Prototyping Affordance study",
-  "description": "A continuous-wave fNIRS dataset from 88 participants who evaluated physical, virtual, and mixed reality prototypes in the 21st Century Prototyping Affordance study. Recordings were made with a 52-channel NIRx system (26 source-detector pairs, two wavelengths) at about 10.17 Hz. The data are a BIDS-NIRS (SNIRF) conversion of the public OSF release, with quality-control and optode montage derivatives.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx system using 26 source-detector pairs (52 channels, two wavelengths) at 10.1725 Hz during a prototype evaluation task. The data were converted to BIDS-NIRS SNIRF without filtering, resampling, or rescaling.",
+  "description": "A BIDS-NIRS conversion of the 21st Century Prototyping Affordance study. It contains continuous-wave fNIRS recordings from 88 participants who evaluated physical, virtual, and mixed reality prototypes. Recordings were made with a 52-channel NIRx system at about 10.17 Hz, and the release includes optode montage coordinates and automated quality-control reports.",
+  "methods_description": "Continuous-wave fNIRS was recorded on a NIRx system with 26 source-detector pairs at two wavelengths (52 channels), sampled at 10.1725 Hz, during a prototype evaluation task. Data were converted to SNIRF without filtering, resampling, or rescaling. Acquisition dates were coarsened to protect privacy.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,7 +19,9 @@
       "term": "fNIRS"
     },
     {
-      "term": "functional near-infrared spectroscopy"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
       "term": "prototyping"
@@ -28,10 +30,7 @@
       "term": "mixed reality"
     },
     {
-      "term": "virtual reality"
-    },
-    {
-      "term": "prefrontal cortex"
+      "term": "dorsolateral prefrontal cortex"
     },
     {
       "term": "design evaluation"
@@ -84,5 +83,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "f6b4a29984502c26feb36380ea919453d085e3da1f1a951050d1b724ddb41e68"
+  "source_hash": "bd3c2d4cd666f65070e18e1ea9b0c63850ff6382ca838f765319944cbbd542c9"
 }
