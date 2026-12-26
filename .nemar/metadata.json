@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The 21st Century Prototyping Affordance study",
-  "description": "This dataset contains continuous-wave fNIRS recordings from 88 participants who evaluated physical, virtual, and mixed reality prototypes in the 21st Century Prototyping Affordance study. Data were recorded with a 52-channel NIRx system (26 source-detector pairs, two wavelengths) at about 10.17 Hz and converted to BIDS-NIRS (SNIRF) with event markers. The study examines prefrontal brain activity during prototype evaluation.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx system using 26 source-detector pairs (52 channels, two wavelengths) at 10.1725 Hz while participants performed a prototype evaluation task. Recordings were converted to SNIRF without filtering or resampling. Acquisition dates were coarsened for privacy.",
+  "description": "A BIDS-NIRS release of continuous-wave fNIRS recordings from 88 participants who evaluated physical, virtual, and mixed reality prototypes in a prototyping affordance study. Data were recorded with a NIRx system (52 channels, 26 source-detector pairs, two wavelengths, ~10.17 Hz) during structured evaluation trials. The release includes event markers, optode montage coordinates, and automated quality-control derivatives.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx system using 26 source-detector pairs at two wavelengths (52 channels) at 10.1725 Hz while participants completed the prototype evaluation task. Data were converted to SNIRF/BIDS-NIRS without filtering, resampling, or rescaling, and acquisition dates were coarsened.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,21 +19,24 @@
       "term": "fNIRS"
     },
     {
-      "term": "functional near-infrared spectroscopy"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
       "term": "prototyping"
+    },
+    {
+      "term": "affordance"
+    },
+    {
+      "term": "prefrontal cortex"
     },
     {
       "term": "mixed reality"
     },
     {
       "term": "design evaluation"
-    },
-    {
-      "term": "Prefrontal Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
     }
   ],
   "related_identifiers": [
@@ -83,5 +86,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "61aaa937c1160222b54ec228b7dcadaf2cb3040d2319fbfe4baeddba9b77623a"
+  "source_hash": "b351559b1c736e0c900a7cdcfedfeac63b40541233fa4688394c0a8f6717fc08"
 }
