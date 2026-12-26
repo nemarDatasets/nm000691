@@ -1,6 +1,5 @@
 # The 21st Century Prototyping Affordance study
 
-The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
 
 ## Overview and scope of this NEMAR deposit
 
@@ -38,11 +37,9 @@ This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release d
 ## Conversion and provenance notes
 
 - Continuous-wave optical time-series samples, time vectors, optode/probe coordinates, and event onsets/durations were converted to BIDS-NIRS SNIRF without filtering, resampling, or rescaling (`code/` documents the conversion scripts).
-- All unscreened or redundant upstream archives, native non-BIDS data copies, auxiliary documents, and subject crosswalk tables are omitted from `sourcedata/` and remain available at the cited upstream DOI.
 
 ## Directory layout
 - `dataset_description.json`, `README.md`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`, `task-prototypeevaluation_events.json`: BIDS root metadata and official CC-BY-4.0 license text.
 - `sub-p001/`..`sub-p088/nirs/`: 88 subject directories containing 88 continuous-wave SNIRF recordings (`*_task-prototypeevaluation_nirs.snirf`, 52 channels at 10.1725 Hz (10.17 Hz)) with per-file `*_nirs.json`, `*_channels.tsv`, `*_events.tsv`, `*_optodes.tsv`, and `*_coordsystem.json`.
-- `sourcedata/`: upstream provenance notes (`sourcedata/README`, `sourcedata/LICENCE-source.txt`).
 - `code/`: BIDS-NIRS conversion, QC, and paper-match scripts/reports.
 - `derivatives/neuralreport/` and `derivatives/fnirs-montage/`: automated signal-quality report and optode montage coordinates.
