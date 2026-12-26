@@ -63,7 +63,6 @@
 	- dataset_description.json: Funding added (1 entry), copied verbatim (funder and award) from the Crossref record of the dataset paper (doi:10.1038/s41598-025-23557-z).
 
 1.0.3
-	- Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit 91b03ed7b072; MATCH.md: fact by fact, deposit value, paper value, verdict, quote, source/page) and the README section "Paper and verification".
 	- the upstream paper directory/ added: 10.1038_s41598-025-23557-z.txt (CC-BY).
 	- dataset_description.json: EthicsApprovals added (only fields that were missing).
 	- *_nirs.json: CapManufacturer, ManufacturersModelName, NIRSPlacementScheme added to 88 sidecar files (descriptive fields stated by the paper); no value from the data changed.
