@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The 21st Century Prototyping Affordance study",
-  "description": "A BIDS-NIRS conversion of the 21st Century Prototyping Affordance study. It contains continuous-wave fNIRS recordings from 88 participants who evaluated physical, virtual, and mixed reality prototypes. Recordings were made with a 52-channel NIRx system at about 10.17 Hz, and the release includes optode montage coordinates and automated quality-control reports.",
-  "methods_description": "Continuous-wave fNIRS was recorded on a NIRx system with 26 source-detector pairs at two wavelengths (52 channels), sampled at 10.1725 Hz, during a prototype evaluation task. Data were converted to SNIRF without filtering, resampling, or rescaling. Acquisition dates were coarsened to protect privacy.",
+  "description": "A BIDS-NIRS release of continuous-wave fNIRS recordings from 88 participants who evaluated physical, virtual, and mixed reality prototypes. Data were recorded with a 52-channel NIRx system (26 source-detector pairs, two wavelengths) at about 10.17 Hz during a prototype evaluation task. The release was converted from the public OSF deposit and includes optode montage coordinates and automated quality-control derivatives.",
+  "methods_description": "Continuous-wave fNIRS was recorded on a NIRx system with 26 source-detector pairs (52 channels, two wavelengths) at 10.1725 Hz while participants evaluated prototypes. Recordings were converted to SNIRF/BIDS-NIRS without filtering, resampling, or rescaling. Acquisition dates were coarsened to protect privacy.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -27,13 +27,13 @@
       "term": "prototyping"
     },
     {
+      "term": "design evaluation"
+    },
+    {
       "term": "mixed reality"
     },
     {
       "term": "dorsolateral prefrontal cortex"
-    },
-    {
-      "term": "design evaluation"
     }
   ],
   "related_identifiers": [
@@ -83,5 +83,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "bd3c2d4cd666f65070e18e1ea9b0c63850ff6382ca838f765319944cbbd542c9"
+  "source_hash": "1d69c0a5ef0dda16c4401d6591f9e7f2c6742c955c1cff69728c501694950acf"
 }
