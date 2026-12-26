@@ -43,3 +43,15 @@ This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release d
 - `sub-p001/`..`sub-p088/nirs/`: 88 subject directories containing 88 continuous-wave SNIRF recordings (`*_task-prototypeevaluation_nirs.snirf`, 52 channels at 10.1725 Hz (10.17 Hz)) with per-file `*_nirs.json`, `*_channels.tsv`, `*_events.tsv`, `*_optodes.tsv`, and `*_coordsystem.json`.
 - `code/`: BIDS-NIRS conversion, QC, and paper-match scripts/reports.
 - `derivatives/neuralreport/` and `derivatives/fnirs-montage/`: automated signal-quality report and optode montage coordinates.
+
+## Experiment and task
+
+Human participants evaluated prototypes in the `prototypeevaluation` task while continuous-wave fNIRS (52 channels, 26 source-detector pairs across two wavelengths, NIRx at 10.1725 Hz) was recorded. Event markers and durations for each recording are stored in `*_task-prototypeevaluation_events.tsv` with descriptions in `task-prototypeevaluation_events.json`. For full experimental protocol, prototype conditions, and behavioral outcomes, see Dybvik et al. (2025), Scientific Reports (https://doi.org/10.1038/s41598-025-23557-z).
+
+## Participants
+
+`participants.tsv` contains only the `participant_id` column (`sub-p001` through `sub-p088`); no shareable demographic or group-assignment variables are included in this release.
+
+## Known issues
+
+Earlier revisions noted minor discrepancies between the published paper and the upstream archive as well as two recordings flagged as outliers during automated quality control; see `CHANGES` and `derivatives/neuralreport/report.html` for current status and signal-quality metrics.
