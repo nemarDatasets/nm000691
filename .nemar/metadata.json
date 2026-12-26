@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The 21st Century Prototyping Affordance study",
-  "description": "A BIDS-NIRS conversion of the 21st Century Prototyping Affordance study. It contains continuous-wave fNIRS recordings from 88 participants who evaluated physical, virtual, and mixed reality prototypes. Recordings were made on a NIRx system with 52 channels (26 source-detector pairs, two wavelengths) at about 10.17 Hz and are stored in SNIRF format. The data support research on prefrontal brain activity during prototype evaluation in design engineering.",
-  "methods_description": "Continuous-wave fNIRS was recorded on a NIRx system with 26 source-detector pairs (52 channels, two wavelengths) at 10.1725 Hz during the prototype evaluation task. Data were converted to BIDS-NIRS SNIRF without filtering, resampling, or rescaling. The measurement date was coarsened to 2024-01-01.",
+  "description": "A continuous-wave fNIRS dataset from 88 participants who evaluated physical, virtual, and mixed reality prototypes in the 21st Century Prototyping Affordance study. Recordings were made with a 52-channel NIRx system (26 source-detector pairs, two wavelengths) at about 10.17 Hz. The data are a BIDS-NIRS (SNIRF) conversion of the public OSF release, with quality-control and optode montage derivatives.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx system using 26 source-detector pairs (52 channels, two wavelengths) at 10.1725 Hz during a prototype evaluation task. The data were converted to BIDS-NIRS SNIRF without filtering, resampling, or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,13 +25,16 @@
       "term": "prototyping"
     },
     {
-      "term": "design engineering"
-    },
-    {
-      "term": "dorsolateral prefrontal cortex"
-    },
-    {
       "term": "mixed reality"
+    },
+    {
+      "term": "virtual reality"
+    },
+    {
+      "term": "prefrontal cortex"
+    },
+    {
+      "term": "design evaluation"
     }
   ],
   "related_identifiers": [
@@ -81,5 +84,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "695363f1b1e09e924a50856dfa194181e9f3eaf373d437bed03e1f58a4437d31"
+  "source_hash": "f6b4a29984502c26feb36380ea919453d085e3da1f1a951050d1b724ddb41e68"
 }
