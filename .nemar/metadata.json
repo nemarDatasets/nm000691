@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The 21st Century Prototyping Affordance study",
-  "description": "A BIDS-NIRS release of continuous-wave fNIRS recordings from 88 participants who evaluated physical, virtual, and mixed reality prototypes. Data were recorded with a 52-channel NIRx system (26 source-detector pairs, two wavelengths) at about 10.17 Hz during a prototype evaluation task. The release was converted from the public OSF deposit and includes optode montage coordinates and automated quality-control derivatives.",
-  "methods_description": "Continuous-wave fNIRS was recorded on a NIRx system with 26 source-detector pairs (52 channels, two wavelengths) at 10.1725 Hz while participants evaluated prototypes. Recordings were converted to SNIRF/BIDS-NIRS without filtering, resampling, or rescaling. Acquisition dates were coarsened to protect privacy.",
+  "description": "A BIDS-NIRS release of continuous-wave fNIRS recordings from 88 participants who evaluated physical, virtual, and mixed reality prototypes. Data were recorded with a 52-channel NIRx system at about 10.17 Hz. The release is converted to SNIRF from the public OSF deposit of the 21st Century Prototyping Affordance study and includes event markers and optode montage information.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx system using 26 source-detector pairs at two wavelengths (52 channels) at 10.1725 Hz while participants performed a prototype evaluation task. Data were converted to BIDS-NIRS SNIRF without filtering, resampling, or rescaling. Acquisition dates were coarsened for privacy.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -21,19 +21,20 @@
     {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
       "term": "prototyping"
     },
     {
-      "term": "design evaluation"
-    },
-    {
       "term": "mixed reality"
     },
     {
-      "term": "dorsolateral prefrontal cortex"
+      "term": "prefrontal cortex"
+    },
+    {
+      "term": "design evaluation"
     }
   ],
   "related_identifiers": [
@@ -70,7 +71,7 @@
     "nirs"
   ],
   "sizes": [
-    "2.43 GB (280 files)"
+    "3.32 GB (368 files)"
   ],
   "formats": [
     ".html",
@@ -83,5 +84,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "1d69c0a5ef0dda16c4401d6591f9e7f2c6742c955c1cff69728c501694950acf"
+  "source_hash": "75c07155591e14b2785a864980a2c2b289bbf663e0c576ef427f46d7e70cffeb"
 }
