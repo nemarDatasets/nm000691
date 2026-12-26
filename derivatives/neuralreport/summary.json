@@ -1,7 +1,7 @@
 {
   "qc_passed": true,
-  "generated_at": "2026-12-11T06:21:51+00:00",
-  "dataset_id": "nm000691_nrtest",
+  "generated_at": "2026-12-26T04:30:56+00:00",
+  "dataset_id": "nm000691",
   "dataset_title": "The 21st Century Prototyping Affordance study",
   "modality": "fnirs",
   "wrapper_class": "BidsFnirs",
@@ -206,7 +206,7 @@
       "study": "BidsFnirs",
       "task": "Other",
       "device": "fNIRS",
-      "report": "bidsfnirs/bidsfnirs_light_20261211T062145Z_validation.html",
+      "report": "bidsfnirs/bidsfnirs_light_20261226T043004Z_validation.html",
       "snapshot_key": "bidsfnirs_light",
       "figures": {},
       "primary": null,
@@ -224,38 +224,36 @@
       ],
       "branches": [],
       "owned": {},
-      "cache_root": "79d95bdacbbd8b75",
+      "cache_root": "c0d98992cb0fe689",
       "complete": true
     },
-    "generated_at": "2026-12-11T06:21:45+00:00",
-    "invocation_id": "b4c4109571e949ca8fdc261a99154491",
+    "generated_at": "2026-12-26T04:30:04+00:00",
+    "invocation_id": "fbfad445ad3e4dccb662773cff5aa4e0",
     "effective_query": "subject_index < 3",
     "projection": null,
     "timings": {
       "schema": 0,
       "extractors": {},
       "sections": {
-        "verdict": 0.00027510523796081543,
-        "overview": 0.0007699429988861084,
-        "data_volume": 0.0018552988767623901,
-        "study_overview": 0.26673388481140137,
-        "sensor3d": 0.00019314885139465332,
-        "events": 0.006206884980201721,
-        "evoked": 5.081295967102051e-06,
-        "decoding": 2.0712614059448242e-06,
-        "drop_grid": 2.995133399963379e-06,
-        "encoding": 2.7120113372802734e-06,
-        "connectivity": 1.5497207641601562e-06,
-        "config": 0.005365893244743347,
-        "runtime": 0.00012943148612976074
+        "verdict": 0.0002848505973815918,
+        "overview": 0.0007937252521514893,
+        "data_volume": 0.001739397644996643,
+        "study_overview": 0.3353884071111679,
+        "sensor3d": 0.00035199522972106934,
+        "events": 0.013310238718986511,
+        "evoked": 5.811452865600586e-06,
+        "decoding": 3.039836883544922e-06,
+        "drop_grid": 4.827976226806641e-06,
+        "encoding": 3.4123659133911133e-06,
+        "connectivity": 5.066394805908203e-06,
+        "config": 0.009367004036903381,
+        "runtime": 0.00020185112953186035
       },
-      "slurm_jobs": {},
-      "slurm_queue": {},
       "subject_compute": {},
       "extractor_prepare": {},
       "cluster": "auto",
       "mode": "cached",
-      "recorded_at": "2026-12-11T06:21:45+00:00",
+      "recorded_at": "2026-12-26T04:30:04+00:00",
       "context": {
         "study": "BidsFnirs",
         "task": null,
@@ -263,19 +261,18 @@
         "cluster": "auto",
         "analysis": "fc8fb4dca69ab045637754c48f7991ed0c531f1d47f40843681b5c92c72b42e8"
       },
-      "total_s": 0.8021504431962967,
-      "accounted_s": 0.6832538843154907,
-      "overhead_s": 0.11889655888080597,
+      "total_s": 9.018960520625114,
+      "accounted_s": 8.153778731822968,
+      "overhead_s": 0.8651817888021469,
       "phases": {
-        "events loading (Study.run)": 0.3164335638284683,
-        "events url map": 0.027899667620658875,
-        "figures build": 0.0018582046031951904,
-        "verdict": 0.00027692317962646484,
-        "report + figures": 0.33678552508354187
+        "events loading (Study.run)": 3.6699573546648026,
+        "events url map": 0.062334224581718445,
+        "figures build": 0.003170683979988098,
+        "verdict": 0.0003876686096191406,
+        "report + figures": 4.417928799986839
       },
       "steps": {}
-    },
-    "single_file_report": "bidsfnirs/bidsfnirs_light_20261211T062145Z_validation.single.html"
+    }
   },
   "failures": []
 }

@@ -1,4 +1,4 @@
-# NeuralReport Quality Control — The 21st Century Prototyping Affordance study
+# NeuralReport Quality Control & Feasibility Report
 
 Automated signal quality and feasibility summary for `The 21st Century Prototyping Affordance study`.
 
