@@ -3,7 +3,7 @@
 
 ## Overview and scope of this NEMAR deposit
 
-This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release derived from the public dataset "The 21st Century Prototyping Affordance study" (`10.17605/osf.io/xh9yw`, Version `2025-06-02`, https://osf.io/xh9yw/). This BIDS-NIRS conversion includes all 88 participants and all 88 continuous-wave fNIRS SNIRF recordings (`task-prototypeevaluation`, 52 channels: 26 source-detector pairs across two wavelengths recorded on NIRx at 10.1725 Hz (10.17 Hz); `MeasurementDate` coarsened to `2024-01-01`). The upstream `fnirsdata.zip` archive, auxiliary texture images, and the 88 timestamped PsychoPy CSV logs from the upstream OSF archive are omitted so no day-level acquisition timestamps remain in file names or headers.
+This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release derived from the public dataset "The 21st Century Prototyping Affordance study" (`10.17605/osf.io/xh9yw`, Version `2025-06-02`, https://osf.io/xh9yw/). This BIDS-NIRS conversion includes all 88 participants and all 88 continuous-wave fNIRS SNIRF recordings (`task-prototypeevaluation`, 52 channels: 26 source-detector pairs across two wavelengths recorded on NIRx at 10.1725 Hz (10.17 Hz); `MeasurementDate` coarsened to `1985-01-01`). The upstream `fnirsdata.zip` archive, auxiliary texture images, and the 88 timestamped PsychoPy CSV logs from the upstream OSF archive are omitted so no day-level acquisition timestamps remain in file names or headers.
 
 ## Source and citation
 
@@ -23,7 +23,7 @@ This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release d
 - **BIDS task labels**: `prototypeevaluation` (`task-prototypeevaluation`)
 - **Channels per recording**: 52 optical channels (2 wavelengths)
 - **Sampling frequency**: 10.1725 Hz (10.17 Hz)
-- **Header acquisition dates (`MeasurementDate`)**: `2024-01-01` (coarsened so no day-level acquisition dates are retained)
+- **Header acquisition dates (`MeasurementDate`)**: `1985-01-01` (coarsened so no day-level acquisition dates are retained)
 
 ## Licence and ethics
 
@@ -41,7 +41,7 @@ This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release d
 ## Directory layout
 - `dataset_description.json`, `README.md`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`, `task-prototypeevaluation_events.json`: BIDS root metadata and official CC-BY-4.0 license text.
 - `sub-p001/`..`sub-p088/nirs/`: 88 subject directories containing 88 continuous-wave SNIRF recordings (`*_task-prototypeevaluation_nirs.snirf`, 52 channels at 10.1725 Hz (10.17 Hz)) with per-file `*_nirs.json`, `*_channels.tsv`, `*_events.tsv`, `*_optodes.tsv`, and `*_coordsystem.json`.
-- `code/`: BIDS-NIRS conversion, QC, and paper-match scripts/reports.
+- `code/`: BIDS-NIRS conversion, QC, and scripts.
 - `derivatives/neuralreport/` and `derivatives/fnirs-montage/`: automated signal-quality report and optode montage coordinates.
 
 ## Experiment and task
