@@ -1,5 +1,5 @@
 {
-  "Name": "The 21st Century Prototyping Affordance study",
+  "Name": "The 21st Century Prototyping Affordance study: fNIRS of 88 participants evaluating physical, virtual and mixed-reality prototypes",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -34,5 +34,5 @@
   "Funding": [
     "EPSRC, EP/W024152/1"
   ],
-  "Version": "1.0.21"
+  "Version": "1.0.22"
 }

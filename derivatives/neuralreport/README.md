@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `The 21st Century Prototyping Affordance study`.
+Automated signal quality and feasibility summary for `The 21st Century Prototyping Affordance study: fNIRS of 88 participants evaluating physical, virtual and mixed-reality prototypes`.
 
 - **QC Status**: PASSED
 - **Modality**: FNIRS

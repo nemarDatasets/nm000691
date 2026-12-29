@@ -1,4 +1,4 @@
-# The 21st Century Prototyping Affordance study
+# The 21st Century Prototyping Affordance study: fNIRS of 88 participants evaluating physical, virtual and mixed-reality prototypes
 
 
 ## Overview and scope of this NEMAR deposit
@@ -51,6 +51,14 @@ Human participants evaluated physical/virtual prototyping affordance conditions 
 ## Participants
 
 `participants.tsv` contains only the `participant_id` column (`sub-p001` through `sub-p088`); no shareable demographic or group-assignment variables are included in this release.
+
+## Channel quality
+
+52 channels in 14 recordings receive too little light and are marked `bad`, with the reason in `status_description`: 46 are below 0.1% and 6 below 1% of the recording's typical channel intensity in most of the recording, and neither of two tests finds a heartbeat. 43 of them use detector D4 (with sources S5, S6 and S7).
+
+Another 21 channels are as weak but show a heartbeat in at least one test. They stay `good`; check them before use: `sub-p001` S7_D4 (850 nm); `sub-p009` S6_D4 (850 nm); `sub-p016` S7_D4 (760 and 850 nm); `sub-p021` S6_D4 (760 and 850 nm), S7_D4 (760 nm); `sub-p036` S5_D4 (760 nm); `sub-p046` S7_D13 (850 nm); `sub-p050` S6_D5 (850 nm); `sub-p054` S1_D2 (760 nm), S5_D4 (760 and 850 nm), S5_D5 (760 and 850 nm); `sub-p056` S7_D4 (760 nm); `sub-p059` S7_D4 (760 and 850 nm); `sub-p072` S7_D4 (760 and 850 nm); `sub-p085` S5_D4 (760 nm).
+
+Method: the typical intensity is the median over the channels of a recording. The heartbeat was searched between 0.8 and 2 Hz with two tests, a peak in the spectrum and a pulse in step with the bright channels.
 
 ## Known issues
 

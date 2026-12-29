@@ -1,3 +1,7 @@
+1.0.22	2026-12-29
+	- Marked 52 channels in 14 recordings with too little light as bad, with the reason in the channel tables; README names 21 weak ones. No recording changed.
+	- Name: kept the title of the source and added what the data are.
+
 1.0.21	2026-12-26
 	- Wording on subject labels and source files; this history shortened (2026-12-28).
 	- Repacked all 88 SNIRF files with placeholder date and time; removed code/paper_match/; regenerated neuralreport.
