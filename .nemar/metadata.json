@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The 21st Century Prototyping Affordance study",
-  "description": "A BIDS-NIRS release of continuous-wave fNIRS recordings from 88 participants who evaluated physical, virtual, and mixed reality prototypes in a prototyping affordance study. Data were recorded with a NIRx system (52 channels, 26 source-detector pairs, two wavelengths, ~10.17 Hz) during structured evaluation trials. The release includes event markers, optode montage coordinates, and automated quality-control derivatives.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx system using 26 source-detector pairs at two wavelengths (52 channels) at 10.1725 Hz while participants completed the prototype evaluation task. Data were converted to SNIRF/BIDS-NIRS without filtering, resampling, or rescaling, and acquisition dates were coarsened.",
+  "description": "A BIDS-NIRS release of continuous-wave fNIRS recordings from 88 participants who evaluated physical, virtual, and mixed reality prototypes in a prototyping affordance study. Recordings used 52 channels (26 source-detector pairs, two wavelengths) on a NIRx system sampled at about 10.17 Hz. The data support investigation of prefrontal brain activity during prototype evaluation.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx system (52 channels, 26 source-detector pairs, two wavelengths, 10.1725 Hz) while participants completed structured prototype evaluation trials. Event markers and optode positions are provided. Data were converted to SNIRF/BIDS-NIRS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -86,5 +86,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "b351559b1c736e0c900a7cdcfedfeac63b40541233fa4688394c0a8f6717fc08"
+  "source_hash": "86441766ab7eb89e019149bf181b6217041e71b957f3e86ccfb5b2701e616256"
 }
