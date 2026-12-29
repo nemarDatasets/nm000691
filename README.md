@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000691-blue)](https://doi.org/10.82901/nemar.nm000691)
+
 # The 21st Century Prototyping Affordance study: fNIRS of 88 participants evaluating physical, virtual and mixed-reality prototypes
 
 
