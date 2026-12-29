@@ -1,85 +1,60 @@
 1.0.21	2026-12-26
-	- Repacked all 88 SNIRF files cleanly with anonymized MeasurementDate 1985-01-01 and MeasurementTime 00:00:00 (0 residual date bytes), removed code/paper_match/, and regenerated derivatives/neuralreport/.
+	- Wording on subject labels and source files; this history shortened (2026-12-28).
+	- Repacked all 88 SNIRF files with placeholder date and time; removed code/paper_match/; regenerated neuralreport.
 
 1.0.18	2026-12-20
-	- Replaced local environment paths in code/ with <PATH_TO_DATA> placeholders (no files deleted).
-	- Renamed README to README.md, corrected BIDS task label to prototypeevaluation, added Directory layout section, cleaned historical removed-path tokens in README.md and CHANGES, and verified official CC-BY-4.0 LICENSE.
+	- Paths in code/ replaced. README.md: task label prototypeevaluation, directory layout. CC-BY-4.0 LICENSE verified.
 
 1.0.17	2026-12-12
-	- Name set to "The 21st Century Prototyping Affordance study" with matching README heading and .nemar/metadata.json title.
-	- Pinned exact versioned SourceDatasets DOI (10.17605/osf.io/xh9yw, Version 2025-06-02) and creator metadata.
-	- Added sanitized 4-file derivatives/neuralreport/ quality-control summary in regular Git.
+	- Name set to "The 21st Century Prototyping Affordance study". SourceDatasets DOI pinned (10.17605/osf.io/xh9yw, 2025-06-02). neuralreport added.
 
 1.0.16	2026-12-06
-	- removed 2 redundant original source file(s) (1 x .json, 1 x .tsv) from the release tree.
-	- reworded 2 stale Name-change line(s) in CHANGES that named titles other than the current Name.
-	- Version in dataset_description.json set to 1.0.16 (was 1.0.15).
+	- Removed 2 redundant source files.
 
 1.0.15	2026-12-02
-	- Coarsened MeasurementDate in the 88 converted SNIRF headers to year-only (2024-01-01); signal data unchanged.
-	- removed 5 auxiliary document/image/debris file(s).
-	- repaired false no-licence boilerplate for open SPDX licence.
-	- updated sourcedata provenance note in README.
-	- Version in dataset_description.json set to 1.0.15 (was 1.0.14).
+	- Placeholder dates in 88 SNIRF headers; signal data unchanged. Removed 5 auxiliary files; licence wording corrected.
 
 1.0.14	2026-12-02
-	- Enrichment: Name 'The 21st Century Prototyping Affordance study (fNIRS)' -> author title.
-	- Enrichment: SourceDatasets DOI bare.
-	- Enrichment: README citation section.
-	- Enrichment: README licence/ethics status.
-	- Enrichment: README at-a-glance.
-	- Enrichment: removed 4 doc/image files.
-	- Enrichment: removed stale file reference the upstream paper directory/10.1038_s41598-025-23557-z.pdf from README.
-	- Version in dataset_description.json set to 1.0.14 (was 1.0.13).
+	- README: citation, licence, ethics and at-a-glance sections. Removed 4 document/image files.
 
 1.0.13
+	- No description recorded.
 
 1.0.12
+	- No description recorded.
 
 1.0.11
-	- Version 1.0.11 recorded in dataset_description.json; root LICENSE added (official CC-BY-4.0 text).
+	- Root LICENSE added (CC-BY-4.0).
 
 1.0.10
-	- README: the 'private copy, not for publication' wording replaced; the licence of the source permits redistribution.
-	- dataset_description.json: GeneratedBy no longer describes the conversion as made for a private copy.
+	- README and GeneratedBy: wording on redistribution.
 
 1.0.9
+	- No description recorded.
 
 1.0.8
-	- Intermediate title in an earlier revision, since superseded by the current Name: DLPFC fNIRS with motion while evaluating physical, virtual or mixed-reality prototypes (Dybvik et al. 2025).
-	- GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
-	- Paper DOI badge added to README (for the EEGDash 'Read paper' link)
+	- GeneratedBy CodeURL points to code/. Intermediate title (no longer in use).
 
 1.0.7
+	- No description recorded.
 
 1.0.6
-	- Paper-match notes: internal tool names removed; no fact, value or verdict changed.
+	- Paper-match notes reworded; no fact or value changed.
 
 1.0.5
-	- Track 2 wave DCE enrichment (Bruno 2026-11-11), additions only: nothing already in the deposit was changed.
-	- derivatives/fnirs-montage/: fNIRS montage derivative added (183 text file(s), checked against its MANIFEST.sha256 and the montage QA).
-	- 1 events.json file(s): Levels of the "trial_type" column added (3 code(s)); existing Levels kept.
-	- Provenance (inputs, sha256s, code version): code/track2/wave_dce.json.
+	- derivatives/fnirs-montage/ added (183 files). Levels of "trial_type" added (3 codes). Provenance: code/track2/wave_dce.json.
 
 1.0.4
-	- Track 2 enrichment (Bruno 2026-11-09), missing values only: nothing already in the deposit was changed.
-	- dataset_description.json: Funding added (1 entry), copied verbatim (funder and award) from the Crossref record of the dataset paper (doi:10.1038/s41598-025-23557-z).
+	- Funding added from Crossref (doi:10.1038/s41598-025-23557-z).
 
 1.0.3
-	- the upstream paper directory/ added: 10.1038_s41598-025-23557-z.txt (CC-BY).
-	- dataset_description.json: EthicsApprovals added (only fields that were missing).
-	- *_nirs.json: CapManufacturer, ManufacturersModelName, NIRSPlacementScheme added to 88 sidecar files (descriptive fields stated by the paper); no value from the data changed.
-	- README Known issues: 2 disagreement(s) between the paper and the data recorded; the data were kept.
+	- EthicsApprovals added; CapManufacturer, ManufacturersModelName and NIRSPlacementScheme added to 88 sidecars from the paper. README: 2 disagreements between paper and data; the data were kept.
 
 1.0.2
-	- the upstream OSF archive directory/ unchanged (101 files).
-	- code/, code/qc/ refreshed; code/processing/ (config.py + fnirs_pipeline.py, one-command fNIRS processing) added or refreshed.
-	- Intermediate title in an earlier revision, since superseded by the current Name: DLPFC fNIRS while evaluating physical, virtual and mixed-reality prototypes (Dybvik et al. 2025).
+	- code/ refreshed; code/processing/ added.
 
 1.0.1
-	- code/ added: converter snapshot f39c2bb7ec, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
-	- the upstream paper directory/ added: open-access PDF of the paper (licence CC-BY, see paper/LICENSE.txt).
-	- code/qc/ added: unit check OK; channel layout CONSISTENT, 2 outlier recordings.
+	- code/ added. Unit check OK; channel layout CONSISTENT, 2 outlier recordings.
 
 1.0.0
 	- Initial private NEMAR copy.

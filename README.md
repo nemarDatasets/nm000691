@@ -3,7 +3,7 @@
 
 ## Overview and scope of this NEMAR deposit
 
-This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release derived from the public dataset "The 21st Century Prototyping Affordance study" (`10.17605/osf.io/xh9yw`, Version `2025-06-02`, https://osf.io/xh9yw/). This BIDS-NIRS conversion includes all 88 participants and all 88 continuous-wave fNIRS SNIRF recordings (`task-prototypeevaluation`, 52 channels: 26 source-detector pairs across two wavelengths recorded on NIRx at 10.1725 Hz (10.17 Hz); `MeasurementDate` coarsened to `1985-01-01`). The upstream `fnirsdata.zip` archive, auxiliary texture images, and the 88 timestamped PsychoPy CSV logs from the upstream OSF archive are omitted so no day-level acquisition timestamps remain in file names or headers.
+This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release derived from the public dataset "The 21st Century Prototyping Affordance study" (`10.17605/osf.io/xh9yw`, Version `2025-06-02`, https://osf.io/xh9yw/). This BIDS-NIRS conversion includes all 88 participants and all 88 continuous-wave fNIRS SNIRF recordings (`task-prototypeevaluation`, 52 channels: 26 source-detector pairs across two wavelengths recorded on NIRx at 10.1725 Hz (10.17 Hz); `MeasurementDate` is the placeholder `1985-01-01`). The upstream `fnirsdata.zip` archive, auxiliary texture images, and the 88 PsychoPy CSV logs from the upstream OSF archive are not included.
 
 ## Source and citation
 
@@ -23,7 +23,7 @@ This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release d
 - **BIDS task labels**: `prototypeevaluation` (`task-prototypeevaluation`)
 - **Channels per recording**: 52 optical channels (2 wavelengths)
 - **Sampling frequency**: 10.1725 Hz (10.17 Hz)
-- **Header acquisition dates (`MeasurementDate`)**: `1985-01-01` (coarsened so no day-level acquisition dates are retained)
+- **Header acquisition dates (`MeasurementDate`)**: `1985-01-01`, a placeholder in every file
 
 ## Licence and ethics
 
@@ -54,4 +54,4 @@ Human participants evaluated physical/virtual prototyping affordance conditions 
 
 ## Known issues
 
-Earlier revisions noted minor discrepancies between the published paper (Dybvik et al., 2025) and the upstream OSF archive (`10.17605/osf.io/xh9yw`, where raw data are kept as released), as well as two recordings flagged as signal-quality outliers during automated QC; exact per-recording metrics are summarized in `derivatives/neuralreport/report.html` and `derivatives/neuralreport/summary.json`, and version history is recorded in `CHANGES`.
+The published paper (Dybvik et al., 2025) and the upstream OSF archive (`10.17605/osf.io/xh9yw`) differ in minor points; the raw data are kept as released. Two recordings were flagged as signal-quality outliers; see `derivatives/neuralreport/`.
